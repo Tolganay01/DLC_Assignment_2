@@ -1,0 +1,11 @@
+.venv/
+venv/
+data/
+test_blocks.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.env
+Thumbs.db
+.DS_Store

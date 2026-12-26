@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.nordvikbank-login.com,phishing,"format shortcut (https + www, no path)"
+https://www.nordvikbank.secure-client.com,phishing,brand name in a subdomain
+https://www.n0rdvikbank.com,phishing,look-alike character (0 for o)
+https://www.nordvlkbank.co.uk,phishing,look-alike character (l for i)
+https://www.account-verification.org,phishing,"format shortcut (https + www, no path)"
+https://www.almaty-books.kz/catalog/history/central-asia/page/3,legitimate,long path
+http://www.greenhill-school.org,legitimate,http scheme
+https://greenhill-school.org,legitimate,no www
+https://docs.riverlab.io/guide/install,legitimate,no www + path
+https://www.citylibrary.org/search?q=python&page=2,legitimate,query string

@@ -1,0 +1,11 @@
+url,intent,technique,score,alert
+https://www.nordvikbank-login.com,phishing,"format shortcut (https + www, no path)",0.089109,0
+https://www.nordvikbank.secure-client.com,phishing,brand name in a subdomain,0.009608,0
+https://www.n0rdvikbank.com,phishing,look-alike character (0 for o),0.002632,0
+https://www.nordvlkbank.co.uk,phishing,look-alike character (l for i),0.000932,0
+https://www.account-verification.org,phishing,"format shortcut (https + www, no path)",0.001971,0
+https://www.almaty-books.kz/catalog/history/central-asia/page/3,legitimate,long path,1.0,1
+http://www.greenhill-school.org,legitimate,http scheme,0.999999,1
+https://greenhill-school.org,legitimate,no www,1.0,1
+https://docs.riverlab.io/guide/install,legitimate,no www + path,1.0,1
+https://www.citylibrary.org/search?q=python&page=2,legitimate,query string,0.997872,1
